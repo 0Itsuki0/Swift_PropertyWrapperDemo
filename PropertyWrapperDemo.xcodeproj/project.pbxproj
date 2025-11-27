@@ -6,8 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		988340242ED8141C00BBCF29 /* MyMacros in Frameworks */ = {isa = PBXBuildFile; productRef = 98D042142ED1A9A200761485 /* MyMacros */; };
+		988340302ED8170D00BBCF29 /* demo.png in Resources */ = {isa = PBXBuildFile; fileRef = 9883402F2ED8170D00BBCF29 /* demo.png */; };
+		98D042362ED8020300761485 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 98D042352ED8020300761485 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		9883402F2ED8170D00BBCF29 /* demo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = demo.png; sourceTree = "<group>"; };
 		98D041F02ED1474200761485 /* PropertyWrapperDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PropertyWrapperDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		98D042352ED8020300761485 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +31,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				988340242ED8141C00BBCF29 /* MyMacros in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +41,8 @@
 		98D041E72ED1474200761485 = {
 			isa = PBXGroup;
 			children = (
+				9883402F2ED8170D00BBCF29 /* demo.png */,
+				98D042352ED8020300761485 /* README.md */,
 				98D041F22ED1474200761485 /* PropertyWrapperDemo */,
 				98D041F12ED1474200761485 /* Products */,
 			);
@@ -65,6 +76,7 @@
 			);
 			name = PropertyWrapperDemo;
 			packageProductDependencies = (
+				98D042142ED1A9A200761485 /* MyMacros */,
 			);
 			productName = PropertyWrapperDemo;
 			productReference = 98D041F02ED1474200761485 /* PropertyWrapperDemo.app */;
@@ -94,6 +106,8 @@
 			);
 			mainGroup = 98D041E72ED1474200761485;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 98D041F12ED1474200761485 /* Products */;
 			projectDirPath = "";
@@ -109,6 +123,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				98D042362ED8020300761485 /* README.md in Resources */,
+				988340302ED8170D00BBCF29 /* demo.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -332,6 +348,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		98D042142ED1A9A200761485 /* MyMacros */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MyMacros;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 98D041E82ED1474200761485 /* Project object */;
 }
